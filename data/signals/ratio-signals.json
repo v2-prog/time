@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-11-28T10:30:00+11:00",
+ "generated_at": "2026-11-30T12:29:57+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -112,7 +112,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://press.ramsaysante.fr/news/ramsay-health-care-shareholders-approve-the-distribution-of-the-stake-of-ramsay-health-care-in-ramsay-sante-3bd03-48d84.html",
     "event": "Ramsay Health Care: shareholders approved distribution of 52.79% Ramsay Santé stake (24 Nov); NSW Supreme Court hearing 27 Nov; distribution scheduled 9 Dec",
-    "timeframe": "weeks",
+    "timeframe": "days",
     "heatmap_level": "ticker",
     "information_only": true
    }
@@ -149,7 +149,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.accc.gov.au/public-registers/acquisitions-and-mergers-registers/acquisitions-register/general-pharma-mayne-pharma",
     "event": "ACCC Phase 1: General Pharma (Genesis Capital) to acquire Mayne Pharma International from Mayne Pharma Group",
-    "timeframe": "months",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -587,7 +587,7 @@
     "verification": "secondary_only",
     "source_url": "https://www.capitalbrief.com/briefing/tal-daiichi-life-lobs-improved-82b-bid-for-challenger-805c2389-9a56-4a8a-ae3f-32f553c3b263/",
     "event": "TAL Dai-ichi lifts its Challenger proposal to $12.20 a share; board says it does not reflect fair value",
-    "timeframe": "days",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }
