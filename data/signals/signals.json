@@ -1,6 +1,6 @@
 {
  "schema": "gov.signal.v1",
- "generated_at": "2026-12-02T15:50:58+11:00",
+ "generated_at": "2026-12-03T02:43:19+11:00",
  "as_of": "2026-11-28T10:30:00+11:00",
  "disclaimer": "General information only, Australia only. Not personal financial or legal advice. No buy, sell or hold calls, entry points or ladders. Verify against the linked primary source before relying on any item.",
  "scope": "Australia only",
@@ -190,7 +190,7 @@
    },
    "reasoning": "A binding domestic supply obligation on east-coast exporters can lower the price they realise on reserved volumes. The impact depends on licence terms that are not set yet, and the obligation starts in 2028.",
    "timeframe": "years",
-   "timeframe_basis": "Effect or decision date 2028-01-01 is 395 days from as-of",
+   "timeframe_basis": "Effect or decision date 2028-01-01 is 394 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -338,7 +338,7 @@
    },
    "reasoning": "RHC's structure changes when the Ramsay Santé stake is distributed as ASX CDIs. RHC's own price reflects the distribution, and CDI trading starts 1 Dec.",
    "timeframe": "days",
-   "timeframe_basis": "Effect or decision date 2026-12-09 is 7 days from as-of",
+   "timeframe_basis": "Effect or decision date 2026-12-09 is 6 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -489,7 +489,7 @@
    },
    "reasoning": "Regulatory risk to the scheme is gone. Price behaviour is anchored to the cash consideration, and the stock would delist if the scheme is implemented.",
    "timeframe": "days",
-   "timeframe_basis": "Effect or decision date 2026-12-04 is 2 days from as-of",
+   "timeframe_basis": "Effect or decision date 2026-12-04 is 1 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -603,7 +603,7 @@
    },
    "reasoning": "ACCC clearance is a gating step for the sale. It combines Mayne's Australian generics with Evaris, so overlap in generics and OTC is the competition question.",
    "timeframe": "weeks",
-   "timeframe_basis": "Effect or decision date 2027-01-25 is 54 days from as-of",
+   "timeframe_basis": "Effect or decision date 2027-01-25 is 53 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -732,7 +732,7 @@
    },
    "reasoning": "The pivotal trial met non-inferiority and the filing is in. Approval and timing are uncertain, and the company says current sales are unaffected. This is a US regulator matter for an ASX-listed company.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 9 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 10 days before as-of)",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -860,7 +860,7 @@
    },
    "reasoning": "Higher inflation keeps rate pressure up ahead of the RBA on 8 Dec. For banks that is mixed: margins against credit quality.",
    "timeframe": "days",
-   "timeframe_basis": "Effect or decision date 2026-12-08 is 6 days from as-of",
+   "timeframe_basis": "Effect or decision date 2026-12-08 is 5 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": []
@@ -1016,7 +1016,7 @@
    },
    "reasoning": "If the scheme does lower east-coast gas prices, large industrial users benefit. That depends on future price settings, and the companies' gas exposure is not verified here.",
    "timeframe": "years",
-   "timeframe_basis": "Effect or decision date 2028-01-01 is 395 days from as-of",
+   "timeframe_basis": "Effect or decision date 2028-01-01 is 394 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -1151,7 +1151,7 @@
    },
    "reasoning": "This is a strategic EV-charging step for Ampol. The deal size is not public and is likely small for the group. The ACCC decision is due 13 Jan 2027.",
    "timeframe": "weeks",
-   "timeframe_basis": "Effect or decision date 2027-01-13 is 42 days from as-of",
+   "timeframe_basis": "Effect or decision date 2027-01-13 is 41 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -1279,7 +1279,7 @@
    },
    "reasoning": "A named enforcement action with reputational and remediation cost. The amounts are not public, so the materiality is likely low for a bank of CBA's size.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 5 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 6 days before as-of)",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -1417,7 +1417,7 @@
    },
    "reasoning": "WA's exemption limits the direct effect on WA-based LNG. The ABC reports the Coalition wanted safeguards on that exemption, so it may remain a political variable.",
    "timeframe": "years",
-   "timeframe_basis": "Effect or decision date 2028-01-01 is 395 days from as-of",
+   "timeframe_basis": "Effect or decision date 2028-01-01 is 394 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -1555,7 +1555,7 @@
    },
    "reasoning": "The admission and agreed penalty make the outcome near-certain, but the amount is negligible for MQG. This is mainly a conduct-record item.",
    "timeframe": "months",
-   "timeframe_basis": "Effect or decision date 2027-02-17 is 77 days from as-of",
+   "timeframe_basis": "Effect or decision date 2027-02-17 is 76 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -1825,7 +1825,7 @@
    },
    "reasoning": "Underwriting lowers revenue risk for successful bidders. Who bids and wins is unknown until June 2027. The new Developer Rating Scheme and First Nations requirements add bid conditions.",
    "timeframe": "months",
-   "timeframe_basis": "Effect or decision date 2027-06-30 is 210 days from as-of",
+   "timeframe_basis": "Effect or decision date 2027-06-30 is 209 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -1940,7 +1940,7 @@
    },
    "reasoning": "The merger is complete, so deal risk is gone and integration risk takes over. The combined plan is due in the June quarter of 2027. Vault holders received GMD shares, which can bring register turnover.",
    "timeframe": "days",
-   "timeframe_basis": "Effect or decision date 2026-11-26 is -6 days from as-of",
+   "timeframe_basis": "Effect or decision date 2026-11-26 is -7 days from as-of",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -2072,7 +2072,7 @@
    },
    "reasoning": "A live control contest with a rejected improved offer. The next step depends on TAL and the board. Any deal would also need regulatory approvals (FIRB, APRA, ACCC) that are not yet sought publicly.",
    "timeframe": "weeks",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 13 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 14 days before as-of)",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -2345,7 +2345,7 @@
    },
    "reasoning": "A lower rebate raises net premiums for affected members, which can push downgrades or lapses. The pensioner carve-out softens this, and start dates are not confirmed here.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 7 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 8 days before as-of)",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -2497,7 +2497,7 @@
    },
    "reasoning": "This is a soft monthly volume read for the Pilbara iron ore chain. One month is noisy and does not split by company.",
    "timeframe": "weeks",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 16 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 17 days before as-of)",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -2636,7 +2636,7 @@
    },
    "reasoning": "Timing of the expansion is tied to government infrastructure decisions, including the SA Northern Water FID next year. Delays there would push the project back.",
    "timeframe": "months",
-   "timeframe_basis": "Effect or decision date 2027-06-30 is 210 days from as-of",
+   "timeframe_basis": "Effect or decision date 2027-06-30 is 209 days from as-of",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -2752,7 +2752,7 @@
    },
    "reasoning": "More consultation may slow or shape future FTAs (the EU deal is in play) but changes no market access now.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 6 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 7 days before as-of)",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -2852,7 +2852,7 @@
    },
    "reasoning": "Government debt-collection work runs from Jul 2027 to as late as 2032 with extensions. This matters only to collection firms that bid, and none are public.",
    "timeframe": "weeks",
-   "timeframe_basis": "Effect or decision date 2026-12-21 is 19 days from as-of",
+   "timeframe_basis": "Effect or decision date 2026-12-21 is 18 days from as-of",
    "verification": {
     "status": "confirmed_primary",
     "items": [
@@ -2966,7 +2966,7 @@
    },
    "reasoning": "Paperless trade documents could cut friction for logistics and trade-heavy businesses over time. The bill is only introduced and use is optional.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 7 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 8 days before as-of)",
    "verification": {
     "status": "confirmed_primary",
     "items": []
@@ -3055,7 +3055,7 @@
    },
    "reasoning": "This shows a fast federal pathway (about two months) for hyperscale data centres. Listed exposure such as power supply or grid is not identified. Council and state approvals are still needed.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 6 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 7 days before as-of)",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -3165,7 +3165,7 @@
    },
    "reasoning": "Higher landside charges and stop-works add cost and delay for container users. The listed exposure is diffuse.",
    "timeframe": "weeks",
-   "timeframe_basis": "Effect or decision date 2027-01-01 is 30 days from as-of",
+   "timeframe_basis": "Effect or decision date 2027-01-01 is 29 days from as-of",
    "verification": {
     "status": "secondary_only",
     "items": [
@@ -3271,7 +3271,7 @@
    },
    "reasoning": "If the FDA requires a trial design Neuren cannot run, the Pitt Hopkins pathway is delayed or uncertain. This is a US regulatory matter for an ASX-listed company, not an Australian government action.",
    "timeframe": "days",
-   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 5 days before as-of)",
+   "timeframe_basis": "No dated effect or decision in the source; bucketed by recency (event 6 days before as-of)",
    "verification": {
     "status": "needs_human_verification",
     "items": [
