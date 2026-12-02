@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_announcements",
- "generated_at": "2026-12-01T20:00:49+11:00",
+ "generated_at": "2026-12-02T15:50:57+11:00",
  "records": [
   {
    "feed": "wa_dmpe_announcements",
@@ -29,8 +29,35 @@
      "periodic_report"
     ]
    },
-   "fetched_at": "2026-12-01T20:00:48+11:00",
+   "fetched_at": "2026-12-02T15:50:57+11:00",
    "record_id": "9e18418d235ac1de"
+  },
+  {
+   "feed": "wa_dmpe_announcements",
+   "entity": null,
+   "entity_name": null,
+   "event_type": "agency_announcement",
+   "event_subtype": null,
+   "occurred_at": "2026-12-02T09:25:22+08:00",
+   "published_at": "2026-12-02T09:25:22+08:00",
+   "title": "DMPE scientist named Superstar of STEM",
+   "source_url": "https://www.wa.gov.au/government/announcements/dmpe-scientist-named-superstar-of-stem",
+   "jurisdiction": "AU-WA",
+   "commodity": [],
+   "value_aud": null,
+   "origin": null,
+   "destination": null,
+   "raw_confidence": 0.95,
+   "price_sensitive": null,
+   "needs_verification": true,
+   "direction": "unassigned",
+   "extra": {
+    "summary": "Department employee joins national Superstars of STEM program.",
+    "agency": "DMPE",
+    "topics": []
+   },
+   "fetched_at": "2026-12-02T15:50:57+11:00",
+   "record_id": "0172ff2b3e0891dd"
   },
   {
    "feed": "wa_dmpe_announcements",
@@ -58,7 +85,7 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-01T20:00:48+11:00",
+   "fetched_at": "2026-12-02T15:50:57+11:00",
    "record_id": "fcacb89a34bbc429"
   },
   {
@@ -85,35 +112,8 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-01T20:00:48+11:00",
+   "fetched_at": "2026-12-02T15:50:57+11:00",
    "record_id": "19a27bdfa34dec17"
-  },
-  {
-   "feed": "wa_dmpe_announcements",
-   "entity": null,
-   "entity_name": null,
-   "event_type": "agency_announcement",
-   "event_subtype": null,
-   "occurred_at": "2026-11-20T10:37:22+08:00",
-   "published_at": "2026-11-20T10:37:22+08:00",
-   "title": "Record jobs propel WA resources sector to new heights",
-   "source_url": "https://www.wa.gov.au/government/announcements/record-jobs-propel-wa-resources-sector-new-heights",
-   "jurisdiction": "AU-WA",
-   "commodity": [],
-   "value_aud": null,
-   "origin": null,
-   "destination": null,
-   "raw_confidence": 0.95,
-   "price_sensitive": null,
-   "needs_verification": true,
-   "direction": "unassigned",
-   "extra": {
-    "summary": "Mining employment hits a record 141,531 full-time equivalent jobs in 2025-26.",
-    "agency": "DMPE",
-    "topics": []
-   },
-   "fetched_at": "2026-12-01T20:00:48+11:00",
-   "record_id": "f3dc933da401b95a"
   }
  ]
 }
