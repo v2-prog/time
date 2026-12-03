@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_announcements",
- "generated_at": "2026-12-03T02:43:19+11:00",
+ "generated_at": "2026-12-03T20:18:47+11:00",
  "records": [
   {
    "feed": "wa_dmpe_announcements",
@@ -29,8 +29,35 @@
      "periodic_report"
     ]
    },
-   "fetched_at": "2026-12-03T02:43:19+11:00",
+   "fetched_at": "2026-12-03T20:18:46+11:00",
    "record_id": "9e18418d235ac1de"
+  },
+  {
+   "feed": "wa_dmpe_announcements",
+   "entity": null,
+   "entity_name": null,
+   "event_type": "agency_announcement",
+   "event_subtype": null,
+   "occurred_at": "2026-12-03T16:13:52+08:00",
+   "published_at": "2026-12-03T16:13:52+08:00",
+   "title": "Public information sessions for proposed Mining Rehabilitation Fund amendments",
+   "source_url": "https://www.wa.gov.au/government/announcements/public-information-sessions-proposed-mining-rehabilitation-fund-amendments",
+   "jurisdiction": "AU-WA",
+   "commodity": [],
+   "value_aud": null,
+   "origin": null,
+   "destination": null,
+   "raw_confidence": 0.95,
+   "price_sensitive": null,
+   "needs_verification": true,
+   "direction": "unassigned",
+   "extra": {
+    "summary": "Online information sessions to support stakeholder consultation on the proposed legislative amendments to the Mining Rehabilitation Fund Act 2012.",
+    "agency": "DMPE",
+    "topics": []
+   },
+   "fetched_at": "2026-12-03T20:18:46+11:00",
+   "record_id": "6ef69984e2c4fb48"
   },
   {
    "feed": "wa_dmpe_announcements",
@@ -56,7 +83,7 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-03T02:43:19+11:00",
+   "fetched_at": "2026-12-03T20:18:46+11:00",
    "record_id": "0172ff2b3e0891dd"
   },
   {
@@ -85,35 +112,8 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-03T02:43:19+11:00",
+   "fetched_at": "2026-12-03T20:18:46+11:00",
    "record_id": "fcacb89a34bbc429"
-  },
-  {
-   "feed": "wa_dmpe_announcements",
-   "entity": null,
-   "entity_name": null,
-   "event_type": "agency_announcement",
-   "event_subtype": null,
-   "occurred_at": "2026-11-23T16:03:00+08:00",
-   "published_at": "2026-11-23T16:03:00+08:00",
-   "title": "Acreage release to boost exploration and greenhouse gas storage",
-   "source_url": "https://www.wa.gov.au/government/announcements/acreage-release-boost-exploration-and-greenhouse-gas-storage",
-   "jurisdiction": "AU-WA",
-   "commodity": [],
-   "value_aud": null,
-   "origin": null,
-   "destination": null,
-   "raw_confidence": 0.95,
-   "price_sensitive": null,
-   "needs_verification": true,
-   "direction": "unassigned",
-   "extra": {
-    "summary": "Seven areas released for petroleum exploration across four WA basins.",
-    "agency": "DMPE",
-    "topics": []
-   },
-   "fetched_at": "2026-12-03T02:43:19+11:00",
-   "record_id": "19a27bdfa34dec17"
   }
  ]
 }

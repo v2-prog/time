@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T02:43:19+11:00",
+ "generated_at": "2026-12-03T20:18:47+11:00",
  "stale_after_hours": 36,
  "summary": {
   "total": 23,
-  "live_ok": 3,
-  "live_problem": 0,
+  "live_ok": 2,
+  "live_problem": 1,
   "never_run": 20
  },
  "feeds": [
@@ -13,10 +13,10 @@
    "label": "ASX company announcements (Resources codes)",
    "kind": "live",
    "status": "ok",
-   "last_run": "2026-12-03T02:43:19+11:00",
-   "last_success": "2026-12-03T02:43:19+11:00",
+   "last_run": "2026-12-03T20:18:47+11:00",
+   "last_success": "2026-12-03T20:18:47+11:00",
    "records": 140,
-   "latest_event": "2026-12-02T18:58:00+11:00",
+   "latest_event": "2026-12-03T14:55:00+11:00",
    "errors": [],
    "per_entity": {
     "BHP": 20,
@@ -33,10 +33,10 @@
    "label": "WA DMPE agency announcements",
    "kind": "live",
    "status": "ok",
-   "last_run": "2026-12-03T02:43:19+11:00",
-   "last_success": "2026-12-03T02:43:19+11:00",
+   "last_run": "2026-12-03T20:18:47+11:00",
+   "last_success": "2026-12-03T20:18:47+11:00",
    "records": 4,
-   "latest_event": "2026-12-02T09:25:22+08:00",
+   "latest_event": "2026-12-03T16:13:52+08:00",
    "errors": [],
    "per_entity": {}
   },
@@ -44,12 +44,14 @@
    "id": "wa_dmpe_tenements",
    "label": "WA DMPE tenement grants (DMIRS-003, CC BY 4.0)",
    "kind": "live",
-   "status": "ok",
-   "last_run": "2026-12-03T02:43:19+11:00",
+   "status": "error",
+   "last_run": "2026-12-03T20:18:47+11:00",
    "last_success": "2026-12-03T02:43:19+11:00",
    "records": 13,
    "latest_event": "2026-11-19",
-   "errors": [],
+   "errors": [
+    "RuntimeError: {'code': 400, 'message': 'Failed to execute query.', 'details': []}"
+   ],
    "per_entity": {}
   },
   {
