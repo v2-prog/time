@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-03T20:18:47+11:00",
+ "generated_at": "2026-12-04T07:15:20+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -186,7 +186,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://investors.polynovo.com/announcements/nJgvQ8-novosorb-btm-achieves-pivotal-trial-endpoints-pma-submitted",
     "event": "PolyNovo submits FDA Premarket Approval application for NovoSorb BTM in full-thickness burns (US regulator; ASX-listed company event)",
-    "timeframe": "days",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }
