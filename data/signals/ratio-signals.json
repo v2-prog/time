@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-07T12:21:34+11:00",
+ "generated_at": "2026-12-08T07:56:44+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -405,7 +405,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.asic.gov.au/about-asic/news-centre/speeches/parliamentary-joint-committee-on-corporations-and-financial-services-opening-statement-27-november-2026",
     "event": "ASIC civil penalty proceedings against Commonwealth Bank over CommBiz fees",
-    "timeframe": "days",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -917,7 +917,7 @@
     "verification": "needs_human_verification",
     "source_url": "https://www.marketindex.com.au/asx/neu/announcements/neuren-updates-on-pitt-hopkins-phase-3-development-program-2A1713364",
     "event": "Neuren update on Pitt Hopkins Phase 3: FDA reportedly prefers a placebo-controlled design Neuren says is not executable (US regulator; ASX-listed company event)",
-    "timeframe": "days",
+    "timeframe": "weeks",
     "heatmap_level": "ticker",
     "information_only": true
    }
