@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-05T03:15:18+11:00",
+ "generated_at": "2026-12-07T12:21:34+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -661,7 +661,7 @@
     "verification": "secondary_only",
     "source_url": "https://www.abc.net.au/news/2026-11-25/pensioners-carved-out-of-cuts-to-private-health-insurance-rebate/107424452",
     "event": "Private health insurance rebate changes passed both houses with a pensioner carve-out",
-    "timeframe": "days",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -698,7 +698,7 @@
     "verification": "secondary_only",
     "source_url": "https://www.abc.net.au/news/2026-11-25/pensioners-carved-out-of-cuts-to-private-health-insurance-rebate/107424452",
     "event": "Private health insurance rebate changes passed both houses with a pensioner carve-out",
-    "timeframe": "days",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }

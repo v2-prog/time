@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_announcements",
- "generated_at": "2026-12-05T03:15:18+11:00",
+ "generated_at": "2026-12-07T12:21:34+11:00",
  "records": [
   {
    "feed": "wa_dmpe_announcements",
@@ -8,10 +8,10 @@
    "entity_name": null,
    "event_type": "agency_announcement",
    "event_subtype": null,
-   "occurred_at": "2026-11-23T16:09:48+08:00",
-   "published_at": "2026-11-23T16:09:48+08:00",
-   "title": "DMPE marks first year with major resources achievements",
-   "source_url": "https://www.wa.gov.au/government/announcements/dmpe-marks-first-year-major-resources-achievements",
+   "occurred_at": "2026-12-07T08:45:22+08:00",
+   "published_at": "2026-12-07T08:45:22+08:00",
+   "title": "DMPE office closure – December and January",
+   "source_url": "https://www.wa.gov.au/government/announcements/dmpe-office-closure-december-and-january",
    "jurisdiction": "AU-WA",
    "commodity": [],
    "value_aud": null,
@@ -22,15 +22,12 @@
    "needs_verification": true,
    "direction": "unassigned",
    "extra": {
-    "summary": "The department has marked its first year of operation with the release of its inaugural Annual Report 2025–26, highlighting faster mining approvals, modernised digital services, new regulatory pathways for emerging industries and advances in geoscience.",
+    "summary": "Christmas and new year closure period 2025-26.",
     "agency": "DMPE",
-    "topics": [
-     "approval",
-     "periodic_report"
-    ]
+    "topics": []
    },
-   "fetched_at": "2026-12-05T03:15:18+11:00",
-   "record_id": "9e18418d235ac1de"
+   "fetched_at": "2026-12-07T12:21:33+11:00",
+   "record_id": "fbaddf6803585182"
   },
   {
    "feed": "wa_dmpe_announcements",
@@ -56,7 +53,7 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-05T03:15:18+11:00",
+   "fetched_at": "2026-12-07T12:21:33+11:00",
    "record_id": "6ef69984e2c4fb48"
   },
   {
@@ -83,7 +80,7 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-05T03:15:18+11:00",
+   "fetched_at": "2026-12-07T12:21:33+11:00",
    "record_id": "0172ff2b3e0891dd"
   },
   {
@@ -92,10 +89,10 @@
    "entity_name": null,
    "event_type": "agency_announcement",
    "event_subtype": null,
-   "occurred_at": "2026-11-25T08:58:40+08:00",
-   "published_at": "2026-11-25T08:58:40+08:00",
-   "title": "Release of annual environmental approvals analysis for FY 2025–26",
-   "source_url": "https://www.wa.gov.au/government/announcements/release-of-annual-environmental-approvals-analysis-fy-2025-26",
+   "occurred_at": "2026-12-07T08:47:14+08:00",
+   "published_at": "2026-12-07T08:47:14+08:00",
+   "title": "DMPE marks first year with major resources achievements",
+   "source_url": "https://www.wa.gov.au/government/announcements/dmpe-marks-first-year-major-resources-achievements",
    "jurisdiction": "AU-WA",
    "commodity": [],
    "value_aud": null,
@@ -106,14 +103,15 @@
    "needs_verification": true,
    "direction": "unassigned",
    "extra": {
-    "summary": "The department's latest report is a deep dive into performance against its target timeframes for environmental applications.",
+    "summary": "The department has marked its first year of operation with the release of its inaugural Annual Report 2025–26, highlighting faster mining approvals, modernised digital services, new regulatory pathways for emerging industries and advances in geoscience.",
     "agency": "DMPE",
     "topics": [
-     "approval"
+     "approval",
+     "periodic_report"
     ]
    },
-   "fetched_at": "2026-12-05T03:15:18+11:00",
-   "record_id": "fcacb89a34bbc429"
+   "fetched_at": "2026-12-07T12:21:33+11:00",
+   "record_id": "64130599e1f6003e"
   }
  ]
 }
