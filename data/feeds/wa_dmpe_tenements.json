@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_tenements",
- "generated_at": "2026-12-09T06:40:41+11:00",
+ "generated_at": "2026-12-09T15:12:11+11:00",
  "records": [
   {
    "feed": "wa_dmpe_tenements",
@@ -37,7 +37,7 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "2424b7cd42989897"
   },
   {
@@ -74,7 +74,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "3e48aebc7259fe5b"
   },
   {
@@ -111,7 +111,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "e0a0097fb4262023"
   },
   {
@@ -148,7 +148,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "84d37e7e0e2da6f1"
   },
   {
@@ -185,7 +185,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "dd8cac42ae68801a"
   },
   {
@@ -222,7 +222,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "af3176e8155661ae"
   },
   {
@@ -258,7 +258,7 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "2492bb3fc495c430"
   },
   {
@@ -297,7 +297,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:41+11:00",
+   "fetched_at": "2026-12-09T15:12:11+11:00",
    "record_id": "1b37797c0044f367"
   }
  ]

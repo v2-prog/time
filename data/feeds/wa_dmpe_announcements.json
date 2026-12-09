@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_announcements",
- "generated_at": "2026-12-09T06:40:41+11:00",
+ "generated_at": "2026-12-09T15:12:11+11:00",
  "records": [
   {
    "feed": "wa_dmpe_announcements",
@@ -26,7 +26,7 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-09T06:40:40+11:00",
+   "fetched_at": "2026-12-09T15:12:10+11:00",
    "record_id": "fbaddf6803585182"
   },
   {
@@ -53,7 +53,7 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-09T06:40:40+11:00",
+   "fetched_at": "2026-12-09T15:12:10+11:00",
    "record_id": "6ef69984e2c4fb48"
   },
   {
@@ -80,7 +80,7 @@
     "agency": "DMPE",
     "topics": []
    },
-   "fetched_at": "2026-12-09T06:40:40+11:00",
+   "fetched_at": "2026-12-09T15:12:10+11:00",
    "record_id": "0172ff2b3e0891dd"
   },
   {
@@ -110,7 +110,7 @@
      "periodic_report"
     ]
    },
-   "fetched_at": "2026-12-09T06:40:40+11:00",
+   "fetched_at": "2026-12-09T15:12:10+11:00",
    "record_id": "64130599e1f6003e"
   }
  ]
