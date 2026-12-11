@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-10T19:26:53+11:00",
+ "generated_at": "2026-12-11T11:30:29+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -880,7 +880,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.tenders.gov.au/Atm/Show/a94e7587-7471-40f8-9351-1a37c93a64d1",
     "event": "ATO request for tender PROC-17649: External Collection Agency mercantile debt management services",
-    "timeframe": "weeks",
+    "timeframe": "days",
     "heatmap_level": "sector",
     "information_only": true
    }
