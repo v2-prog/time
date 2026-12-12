@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_tenements",
- "generated_at": "2026-12-11T20:49:02+11:00",
+ "generated_at": "2026-12-12T11:42:56+11:00",
  "records": [
   {
    "feed": "wa_dmpe_tenements",
@@ -37,7 +37,7 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "2424b7cd42989897"
   },
   {
@@ -74,7 +74,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "3e48aebc7259fe5b"
   },
   {
@@ -111,7 +111,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "e0a0097fb4262023"
   },
   {
@@ -148,7 +148,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "84d37e7e0e2da6f1"
   },
   {
@@ -185,7 +185,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "dd8cac42ae68801a"
   },
   {
@@ -222,7 +222,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "af3176e8155661ae"
   },
   {
@@ -258,47 +258,8 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
+   "fetched_at": "2026-12-12T11:42:56+11:00",
    "record_id": "2492bb3fc495c430"
-  },
-  {
-   "feed": "wa_dmpe_tenements",
-   "entity": "FMG",
-   "entity_name": "FMG PILBARA PTY LTD",
-   "event_type": "mining_lease_granted",
-   "event_subtype": "mining_lease",
-   "occurred_at": "2026-10-12",
-   "published_at": "2026-12-10T15:10:50+11:00",
-   "title": "Mining Lease M 47/1657 granted to FMG PILBARA PTY LTD",
-   "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
-   "jurisdiction": "AU-WA",
-   "commodity": [
-    "iron_ore"
-   ],
-   "value_aud": null,
-   "origin": null,
-   "destination": null,
-   "raw_confidence": 0.95,
-   "price_sensitive": null,
-   "needs_verification": true,
-   "direction": "unassigned",
-   "extra": {
-    "tenement_id": "M 47/1657",
-    "status": "LIVE",
-    "holders": [
-     "FMG PILBARA PTY LTD"
-    ],
-    "area": 1318.36275,
-    "area_unit": "HA.",
-    "agency": "DMPE",
-    "licence": "CC BY 4.0 (data.wa.gov.au, DMIRS-003)",
-    "topics": [
-     "approval",
-     "mining_lease"
-    ]
-   },
-   "fetched_at": "2026-12-11T20:49:02+11:00",
-   "record_id": "1b37797c0044f367"
   }
  ]
 }
