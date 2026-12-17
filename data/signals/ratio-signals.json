@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-17T11:59:07+11:00",
+ "generated_at": "2026-12-18T01:31:31+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
