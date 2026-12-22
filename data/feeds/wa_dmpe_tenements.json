@@ -1,6 +1,6 @@
 {
  "feed": "wa_dmpe_tenements",
- "generated_at": "2026-12-23T02:13:10+11:00",
+ "generated_at": "2026-12-23T10:54:40+11:00",
  "records": [
   {
    "feed": "wa_dmpe_tenements",
@@ -9,7 +9,7 @@
    "event_type": "mining_lease_granted",
    "event_subtype": "mining_lease",
    "occurred_at": "2026-12-17",
-   "published_at": "2026-12-21T15:11:06+11:00",
+   "published_at": "2026-12-22T15:10:52+11:00",
    "title": "Mining Lease M 70/1307 granted to HEIDELBERG MATERIALS AUSTRALIA PTY LTD",
    "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
    "jurisdiction": "AU-WA",
@@ -36,7 +36,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-23T02:13:10+11:00",
+   "fetched_at": "2026-12-23T10:54:40+11:00",
    "record_id": "c7837adf2ce7590b"
   },
   {
@@ -46,7 +46,7 @@
    "event_type": "tenement_granted",
    "event_subtype": "retention_licence",
    "occurred_at": "2026-11-19",
-   "published_at": "2026-12-21T15:11:19+11:00",
+   "published_at": "2026-12-22T15:11:04+11:00",
    "title": "Retention Licence R 47/23 granted to FMG PILBARA PTY LTD",
    "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
    "jurisdiction": "AU-WA",
@@ -74,7 +74,7 @@
      "approval"
     ]
    },
-   "fetched_at": "2026-12-23T02:13:10+11:00",
+   "fetched_at": "2026-12-23T10:54:40+11:00",
    "record_id": "2424b7cd42989897"
   },
   {
@@ -84,7 +84,7 @@
    "event_type": "mining_lease_granted",
    "event_subtype": "mining_lease",
    "occurred_at": "2026-11-18",
-   "published_at": "2026-12-21T15:10:58+11:00",
+   "published_at": "2026-12-22T15:10:44+11:00",
    "title": "Mining Lease M 15/1937 granted to KAMBALDA WEST LITHIUM PTY LTD",
    "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
    "jurisdiction": "AU-WA",
@@ -111,7 +111,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-23T02:13:10+11:00",
+   "fetched_at": "2026-12-23T10:54:40+11:00",
    "record_id": "3e48aebc7259fe5b"
   },
   {
@@ -121,7 +121,7 @@
    "event_type": "mining_lease_granted",
    "event_subtype": "mining_lease",
    "occurred_at": "2026-11-12",
-   "published_at": "2026-12-21T15:11:01+11:00",
+   "published_at": "2026-12-22T15:10:47+11:00",
    "title": "Mining Lease M 37/1366 granted to NORTHERN STAR (SR MINING) PTY LTD",
    "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
    "jurisdiction": "AU-WA",
@@ -148,7 +148,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-23T02:13:10+11:00",
+   "fetched_at": "2026-12-23T10:54:40+11:00",
    "record_id": "e0a0097fb4262023"
   },
   {
@@ -158,7 +158,7 @@
    "event_type": "mining_lease_granted",
    "event_subtype": "mining_lease",
    "occurred_at": "2026-11-11",
-   "published_at": "2026-12-21T15:11:01+11:00",
+   "published_at": "2026-12-22T15:10:48+11:00",
    "title": "Mining Lease M 37/1425 granted to CAVALIER RESOURCES LIMITED",
    "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
    "jurisdiction": "AU-WA",
@@ -185,7 +185,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-23T02:13:10+11:00",
+   "fetched_at": "2026-12-23T10:54:40+11:00",
    "record_id": "84d37e7e0e2da6f1"
   },
   {
@@ -195,7 +195,7 @@
    "event_type": "mining_lease_granted",
    "event_subtype": "mining_lease",
    "occurred_at": "2026-11-02",
-   "published_at": "2026-12-21T15:11:06+11:00",
+   "published_at": "2026-12-22T15:10:52+11:00",
    "title": "Mining Lease M 59/799 granted to CERVANTES GOLD PTY LTD",
    "source_url": "https://catalogue.data.wa.gov.au/dataset/mining-tenements-dmirs-003",
    "jurisdiction": "AU-WA",
@@ -222,7 +222,7 @@
      "mining_lease"
     ]
    },
-   "fetched_at": "2026-12-23T02:13:10+11:00",
+   "fetched_at": "2026-12-23T10:54:40+11:00",
    "record_id": "dd8cac42ae68801a"
   }
  ]
