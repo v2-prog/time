@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-22T12:41:03+11:00",
+ "generated_at": "2026-12-23T02:13:10+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -479,7 +479,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-275mr-macquarie-admits-failures-over-savings-account-welcome-rate-offer",
     "event": "Macquarie admits Welcome Rate contravention; $14m penalty jointly proposed",
-    "timeframe": "months",
+    "timeframe": "weeks",
     "heatmap_level": "sector",
     "information_only": true
    }
