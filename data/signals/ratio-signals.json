@@ -1,6 +1,6 @@
 {
  "schema": "ratio.signal.v1",
- "generated_at": "2026-12-31T11:33:25+11:00",
+ "generated_at": "2027-01-01T02:35:17+11:00",
  "example": false,
  "experimental": true,
  "source_feed": "v2-prog/time data/signals/signals.json (gov.signal.v1)",
@@ -39,7 +39,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
     "event": "Domestic Gas Reservation Scheme law passed: exporters must supply up to 20% of annual export volumes to the domestic market from 1 Jan 2028",
-    "timeframe": "years",
+    "timeframe": "months",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -75,7 +75,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
     "event": "Domestic Gas Reservation Scheme law passed: exporters must supply up to 20% of annual export volumes to the domestic market from 1 Jan 2028",
-    "timeframe": "years",
+    "timeframe": "months",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -257,7 +257,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
     "event": "Gas reservation law passed: policy aimed at domestic gas supply and prices for industry",
-    "timeframe": "years",
+    "timeframe": "months",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -294,7 +294,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
     "event": "Gas reservation law passed: policy aimed at domestic gas supply and prices for industry",
-    "timeframe": "years",
+    "timeframe": "months",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -331,7 +331,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
     "event": "Gas reservation law passed: policy aimed at domestic gas supply and prices for industry",
-    "timeframe": "years",
+    "timeframe": "months",
     "heatmap_level": "sector",
     "information_only": true
    }
@@ -442,7 +442,7 @@
     "verification": "confirmed_primary",
     "source_url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
     "event": "Gas reservation law passed with Western Australia exempt (WA keeps its own policy)",
-    "timeframe": "years",
+    "timeframe": "months",
     "heatmap_level": "sector",
     "information_only": true
    }
